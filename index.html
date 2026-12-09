@@ -2,10 +2,7 @@
 <html lang="th">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ตัวคำนวณส่วนลด iPhone 18 Series</title>
-</head>
-<body>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ตัวคำนวณส่วนลด iPhone 18</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -307,18 +304,20 @@
         <div class="seg-btn-row" id="tc-series-toggle"></div>
         <div class="storage-grid" id="tc-storage-grid"></div>
         <div class="rrp-line">ราคาเครื่องปกติ <strong class="num" id="tc-rrp-display">฿0</strong></div>
-        <p class="field-label" style="margin-top:14px;">ประเภทลูกค้า</p>
+        <p class="field-label" style="margin-top:14px;">ประเภทการซื้อ / สถานะลูกค้า</p>
         <div class="radio-list" id="tc-customer-list"></div>
       </section>
 
       <section class="card" id="tc-step-purchase">
-        <h2><span class="step-no">2</span>รูปแบบการซื้อ</h2>
-        <div class="seg-btn-row" id="tc-mode-toggle"></div>
+        <h2><span class="step-no">2</span>แพ็กเกจรายเดือน และสิทธิพิเศษลูกค้าทรู ดีแทค</h2>
         <div id="tc-package-block">
           <p class="field-label">เลือกแพ็กเกจรายเดือน (บาท/เดือน)</p>
           <div class="package-grid" id="tc-package-grid"></div>
         </div>
-        <p class="note" id="tc-cash-note" hidden>ซื้อเครื่องเปล่าจะไม่ได้รับส่วนลดค่าเครื่องจากแพ็กเกจ แต่ยังรับส่วนลด Trade-in On Top ต่อที่ 1 ได้ในอัตราฐาน (1,000 บาท) หากนำเครื่องเก่ามาเทรด</p>
+        <div id="tc-privilege-block" style="margin-top:16px;">
+          <p class="field-label">สิทธิพิเศษสำหรับลูกค้าทรู ดีแทค (เลือกได้ 1 สิทธิ์)</p>
+          <div class="radio-list" id="tc-privilege-list"></div>
+        </div>
       </section>
 
       <section class="card" id="tc-step-tradein">
@@ -327,9 +326,8 @@
       </section>
 
       <section class="card" id="tc-step-bonus">
-        <h2><span class="step-no">4</span>สิทธิพิเศษเพิ่มเติม <span style="font-weight:400;color:var(--muted);font-size:13px;">(ไม่บังคับ)</span></h2>
-        <div class="radio-list" id="tc-bonus-list"></div>
-        <p class="note" style="margin-top:12px;">บัตรเครดิตบางประเภทยังมีสิทธิ์เครดิตเงินคืนเพิ่มเติมเมื่อผ่อนชำระ 0% นาน 10 เดือนขึ้นไป (เช่น บัตรกรุงศรี เก่าแลกใหม่ รับเครดิตเงินคืนเพิ่ม 888 บาท ยอดตั้งแต่ 20,000 บาทขึ้นไป หรือบัตร UOB รับเครดิตเงินคืนสูงสุด 400 บาท พร้อม GrabFood e-coupon) — เป็นเครดิตเงินคืนจากธนาคารโดยตรง ไม่ได้หักออกจากราคา ณ จุดขาย และไม่ได้รวมอยู่ในยอดคำนวณด้านล่าง ต้องลงทะเบียนรับสิทธิ์กับธนาคารแยกต่างหาก</p>
+        <h2><span class="step-no">4</span>ส่วนลด On-Top <span style="font-weight:400;color:var(--muted);font-size:13px;">(ไม่บังคับ)</span></h2>
+        <div id="tc-ontop-list"></div>
       </section>
 
     </main>
@@ -358,7 +356,7 @@
   </div>
 
   <footer>
-    ข้อมูลอ้างอิงจากเอกสาร "iPhone18_TradeIn_Updated_Slides_1-8_FINAL.pptx" และตารางเงื่อนไข "ส่วนลดและเงื่อนไขการใช้ส่วนลด iPhone 18 Series.xlsx" (ชีท 1-30 พ.ย. 69) ครอบคลุมเฉพาะ iPhone 18 Pro / Pro Max ความจุ 256GB และ 512GB · ส่วนลด Trade-in On Top ใช้ได้กับแพ็กเกจ 699 บาท/เดือนขึ้นไป หรือซื้อเครื่องเปล่าเท่านั้น (ไม่รวมแพ็กเกจ 599) · ส่วนเพิ่มพิเศษ (Special On Top) ในตารางมีผลเฉพาะวันที่ 21–30 พ.ย. 2569 เท่านั้น ส่วนเงื่อนไขอื่นมีผล 1–30 พ.ย. 2569 · ราคาที่คำนวณนี้ยังไม่รวมมูลค่ารับซื้อเครื่องเก่าที่ประเมินจริงหน้าร้าน (แยกคิดต่างหาก) · ตรวจสอบเงื่อนไขและราคาจริง ณ จุดขายทุกครั้ง
+    ข้อมูลอ้างอิงจากตัวคำนวณราคาอย่างเป็นทางการของ True (deal.true.th/apple/iphone-duo-price-promotion.html) ดึงข้อมูลสดเมื่อ 9 ธ.ค. 2569 (RRP/แพ็กเกจ/สิทธิพิเศษ ปรับปรุงล่าสุด 8 ต.ค. 69 และ 27 พ.ย. 69 · ตาราง Trade-in ปรับปรุง 27 พ.ย. 69 สำหรับแคมเปญรอบ 1 ธ.ค. 69 – 6 ม.ค. 70) ครอบคลุม iPhone 18 Pro / Pro Max / iPhone Duo ความจุ 256GB–2TB · ส่วนลด Trade-in On Top ต่อที่ 1 ใช้ได้กับแพ็กเกจ 699 บาท/เดือนขึ้นไป หรือซื้อเครื่องเปล่าเท่านั้น (ไม่รวมแพ็กเกจ 599) · บัตรเครดิตกรุงศรี เก่าแลกใหม่ มีเครดิตเงินคืนเพิ่มอีก 888 บาทจากธนาคารโดยตรง (ผ่อน 10 เดือนขึ้นไป ยอดตั้งแต่ 20,000 บาท ระยะเวลา 11 ก.ย. 69 – 28 ก.พ. 70 ลงทะเบียนกับธนาคารเอง) ไม่ได้รวมอยู่ในยอดคำนวณด้านล่าง · ราคาที่คำนวณนี้ยังไม่รวมมูลค่ารับซื้อเครื่องเก่าที่ประเมินจริงหน้าร้าน (แยกคิดต่างหาก) · ตรวจสอบเงื่อนไขและราคาจริง ณ จุดขายทุกครั้ง เนื่องจากโปรโมชันเปลี่ยนแปลงได้ตลอดเวลา
   </footer>
   </div>
 
@@ -380,98 +378,162 @@
 
 
 /* ================= TRADE-IN CAMPAIGN CALCULATOR ================= */
+/* Data source: True.th's own live calculator at
+   https://deal.true.th/apple/iphone-duo-price-promotion.html
+   (JSON feeds: step1-device-prices, step2-promotion, step3-trade,
+   step4-payment, step5-ontop — fetched live, "updated" 2026-10-08 /
+   2026-11-27). Campaign window for trade-in bonuses: 1 ธ.ค. 2569 – 6 ม.ค. 2570. */
 (function(){
   "use strict";
 
+  var TC_SERIES = [
+    {key:'pro',    label:'iPhone 18 Pro'},
+    {key:'promax', label:'iPhone 18 Pro Max'},
+    {key:'duo',    label:'iPhone Duo'}
+  ];
+
   var TC_MODELS = [
-    {id:'pro-256',    series:'Pro',     storage:'256GB', rrp:48900},
-    {id:'pro-512',    series:'Pro',     storage:'512GB', rrp:56900},
-    {id:'promax-256', series:'Pro Max', storage:'256GB', rrp:52900},
-    {id:'promax-512', series:'Pro Max', storage:'512GB', rrp:60900}
+    {id:'pro-256',    series:'pro',    storage:'256GB', rrp:48900},
+    {id:'pro-512',    series:'pro',    storage:'512GB', rrp:56900},
+    {id:'pro-1tb',    series:'pro',    storage:'1TB',   rrp:72900},
+    {id:'pro-2tb',    series:'pro',    storage:'2TB',   rrp:96900},
+    {id:'promax-256', series:'promax',storage:'256GB', rrp:52900},
+    {id:'promax-512', series:'promax',storage:'512GB', rrp:60900},
+    {id:'promax-1tb', series:'promax',storage:'1TB',   rrp:76900},
+    {id:'promax-2tb', series:'promax',storage:'2TB',   rrp:100900},
+    {id:'duo-256',    series:'duo',   storage:'256GB', rrp:79900},
+    {id:'duo-512',    series:'duo',   storage:'512GB', rrp:87900},
+    {id:'duo-1tb',    series:'duo',   storage:'1TB',   rrp:103900},
+    {id:'duo-2tb',    series:'duo',   storage:'2TB',   rrp:127900}
   ];
 
-  var TC_PACKAGES = [
-    {price:599,  disc:3100, deposit:100},
-    {price:699,  disc:3600, deposit:100},
-    {price:899,  disc:4700, deposit:500},
-    {price:999,  disc:5200, deposit:1000},
-    {price:1199, disc:6200, deposit:1000},
-    {price:1299, disc:6700, deposit:1500},
-    {price:1499, disc:7700, deposit:2500}
+  /* Package discount tiers. iPhone 18 Pro / Pro Max share one table (599–1499,
+     badge at 1499); iPhone Duo uses the site's default table (699–1699, badge at 1699) —
+     True.th's own data has no separate packagesByModel entry for "iPhone Duo". */
+  var TC_PACKAGES_PRO = [
+    {price:1499, disc:7700, fee:2500, badge:true},
+    {price:1299, disc:6700, fee:1500},
+    {price:1199, disc:6200, fee:1000},
+    {price:999,  disc:5200, fee:1000},
+    {price:899,  disc:4700, fee:500},
+    {price:699,  disc:3600, fee:100},
+    {price:599,  disc:3100, fee:100}
+  ];
+  var TC_PACKAGES_DUO = [
+    {price:1699, disc:8800, fee:3500, badge:true},
+    {price:1499, disc:7700, fee:2500},
+    {price:1299, disc:6700, fee:1500},
+    {price:1199, disc:6200, fee:1000},
+    {price:999,  disc:5200, fee:1000},
+    {price:899,  disc:4700, fee:500},
+    {price:699,  disc:3600, fee:100}
+  ];
+  function tcGetPackages(){
+    return tcState.series === 'duo' ? TC_PACKAGES_DUO : TC_PACKAGES_PRO;
+  }
+
+  var TC_AOU_TIERS = [
+    {id:'1',  title:'1 ปี',  base:300,  double:600},
+    {id:'2',  title:'2 ปี',  base:500,  double:1000},
+    {id:'11', title:'11 ปี', base:1000, double:2000}
   ];
 
+  var TC_POINTS_OPTIONS = [
+    {id:'true-10000', title:'10,000 ทรูพอยท์', amount:5000},
+    {id:'true-500',   title:'500 ทรูพอยท์',    amount:500},
+    {id:'dtac-30000', title:'30,000 ดีแทคคอยน์', amount:5000},
+    {id:'dtac-1000',  title:'1,000 ดีแทคคอยน์',  amount:500}
+  ];
+
+  var TC_DUO_BONUS_OPTIONS = [
+    {id:'trueblack', title:'ทรูแบล็ค (ใช้ 10,000 พอยท์)',        amount:5000},
+    {id:'platinum',  title:'PLATINUM BLUE MEMBER (ใช้ 30,000 คอยน์)', amount:5000}
+  ];
+
+  var TC_MSTAMP_AMOUNT = 1000;
+
+  /* Trade-in On Top: "ต่อที่ 1" — base bonus by purchase type/package tier */
+  function tcTier1(){
+    if(!tcState.tradeIn) return 0;
+    if(tcState.promo === 'device') return 1000;
+    if(tcState.pkg >= 1499) return 2500;
+    if(tcState.pkg >= 699) return 2000;
+    return null; // package 599 is excluded
+  }
+
+  /* Trade-in On Top: "ต่อที่ 2" — bonus by old-device model/capacity + payment method */
   var TRADEIN_CAMPAIGN_MODELS = [
-    {m:'iPhone 17',c:'256GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 17',c:'512GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone Air',c:'256GB',ib:1500,is:300,ob:1000,os:300},
-    {m:'iPhone Air',c:'512GB',ib:1500,is:300,ob:1000,os:300},
-    {m:'iPhone Air',c:'1TB',ib:1500,is:300,ob:1000,os:300},
-    {m:'iPhone 17 Pro',c:'256GB',ib:2500,is:500,ob:2000,os:500},
-    {m:'iPhone 17 Pro',c:'512GB',ib:2500,is:500,ob:2000,os:500},
-    {m:'iPhone 17 Pro',c:'1TB',ib:2500,is:500,ob:2000,os:500},
+    {m:'iPhone 17',c:'256GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 17',c:'512GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone Air',c:'256GB',ib:1800,is:300,ob:1300,os:300},
+    {m:'iPhone Air',c:'512GB',ib:1800,is:300,ob:1300,os:300},
+    {m:'iPhone Air',c:'1TB',ib:1800,is:300,ob:1300,os:300},
+    {m:'iPhone 17 Pro',c:'256GB',ib:3000,is:500,ob:2500,os:500},
+    {m:'iPhone 17 Pro',c:'512GB',ib:3000,is:500,ob:2500,os:500},
+    {m:'iPhone 17 Pro',c:'1TB',ib:3000,is:500,ob:2500,os:500},
     {m:'iPhone 17 Pro Max',c:'256GB',ib:3000,is:500,ob:2500,os:500},
-    {m:'iPhone 17 Pro Max',c:'512GB',ib:3000,is:600,ob:2500,os:600},
-    {m:'iPhone 17 Pro Max',c:'1TB',ib:3500,is:600,ob:3000,os:600},
-    {m:'iPhone 17 Pro Max',c:'2TB',ib:3500,is:600,ob:3000,os:600},
-    {m:'iPhone 17e',c:'256GB',ib:1500,is:200,ob:1000,os:200},
-    {m:'iPhone 17e',c:'512GB',ib:1500,is:200,ob:1000,os:200},
-    {m:'iPhone 16',c:'128GB',ib:1000,is:200,ob:500,os:200},
-    {m:'iPhone 16',c:'256GB',ib:1000,is:200,ob:500,os:200},
-    {m:'iPhone 16',c:'512GB',ib:1000,is:200,ob:500,os:200},
-    {m:'iPhone 16 Plus',c:'128GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Plus',c:'256GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Plus',c:'512GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Pro',c:'128GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Pro',c:'256GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Pro',c:'512GB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Pro',c:'1TB',ib:1000,is:300,ob:500,os:300},
-    {m:'iPhone 16 Pro Max',c:'256GB',ib:1000,is:400,ob:500,os:400},
-    {m:'iPhone 16 Pro Max',c:'512GB',ib:1000,is:400,ob:500,os:400},
-    {m:'iPhone 16 Pro Max',c:'1TB',ib:1000,is:400,ob:500,os:400},
-    {m:'iPhone 16e',c:'128GB',ib:1000,is:200,ob:500,os:200},
-    {m:'iPhone 16e',c:'256GB',ib:1000,is:200,ob:500,os:200},
-    {m:'iPhone 16e',c:'512GB',ib:1000,is:200,ob:500,os:200},
-    {m:'iPhone 15',c:'128GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 15',c:'256GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 15',c:'512GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 15 Plus',c:'128GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 15 Plus',c:'256GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 15 Plus',c:'512GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 15 Pro',c:'128GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 15 Pro',c:'256GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 15 Pro',c:'512GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 15 Pro',c:'1TB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 15 Pro Max',c:'256GB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 15 Pro Max',c:'512GB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 15 Pro Max',c:'1TB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 14',c:'128GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 14',c:'256GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 14',c:'512GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 14 Plus',c:'128GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 14 Plus',c:'256GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 14 Plus',c:'512GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 14 Pro',c:'128GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 14 Pro',c:'256GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 14 Pro',c:'512GB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 14 Pro',c:'1TB',ib:500,is:300,ob:300,os:300},
-    {m:'iPhone 14 Pro Max',c:'128GB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 14 Pro Max',c:'256GB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 14 Pro Max',c:'512GB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 14 Pro Max',c:'1TB',ib:500,is:500,ob:300,os:500},
-    {m:'iPhone 13',c:'128GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13',c:'256GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13',c:'512GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 mini',c:'128GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 mini',c:'256GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 mini',c:'512GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 Pro',c:'128GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 Pro',c:'256GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 Pro',c:'512GB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 Pro',c:'1TB',ib:500,is:100,ob:300,os:100},
-    {m:'iPhone 13 Pro Max',c:'128GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 13 Pro Max',c:'256GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 13 Pro Max',c:'512GB',ib:500,is:200,ob:300,os:200},
-    {m:'iPhone 13 Pro Max',c:'1TB',ib:500,is:200,ob:300,os:200},
+    {m:'iPhone 17 Pro Max',c:'512GB',ib:3100,is:600,ob:2600,os:600},
+    {m:'iPhone 17 Pro Max',c:'1TB',ib:3600,is:600,ob:3100,os:600},
+    {m:'iPhone 17 Pro Max',c:'2TB',ib:3600,is:600,ob:3100,os:600},
+    {m:'iPhone 17e',c:'256GB',ib:1700,is:200,ob:1200,os:200},
+    {m:'iPhone 17e',c:'512GB',ib:1700,is:200,ob:1200,os:200},
+    {m:'iPhone 16',c:'128GB',ib:1200,is:200,ob:700,os:200},
+    {m:'iPhone 16',c:'256GB',ib:1200,is:200,ob:700,os:200},
+    {m:'iPhone 16',c:'512GB',ib:1200,is:200,ob:700,os:200},
+    {m:'iPhone 16 Plus',c:'128GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Plus',c:'256GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Plus',c:'512GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Pro',c:'128GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Pro',c:'256GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Pro',c:'512GB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Pro',c:'1TB',ib:1300,is:300,ob:800,os:300},
+    {m:'iPhone 16 Pro Max',c:'256GB',ib:1400,is:400,ob:900,os:400},
+    {m:'iPhone 16 Pro Max',c:'512GB',ib:1400,is:400,ob:900,os:400},
+    {m:'iPhone 16 Pro Max',c:'1TB',ib:1400,is:400,ob:900,os:400},
+    {m:'iPhone 16e',c:'128GB',ib:1200,is:200,ob:700,os:200},
+    {m:'iPhone 16e',c:'256GB',ib:1200,is:200,ob:700,os:200},
+    {m:'iPhone 16e',c:'512GB',ib:1200,is:200,ob:700,os:200},
+    {m:'iPhone 15',c:'128GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 15',c:'256GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 15',c:'512GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 15 Plus',c:'128GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 15 Plus',c:'256GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 15 Plus',c:'512GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 15 Pro',c:'128GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 15 Pro',c:'256GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 15 Pro',c:'512GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 15 Pro',c:'1TB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 15 Pro Max',c:'256GB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 15 Pro Max',c:'512GB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 15 Pro Max',c:'1TB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 14',c:'128GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 14',c:'256GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 14',c:'512GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 14 Plus',c:'128GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 14 Plus',c:'256GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 14 Plus',c:'512GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 14 Pro',c:'128GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 14 Pro',c:'256GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 14 Pro',c:'512GB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 14 Pro',c:'1TB',ib:800,is:300,ob:600,os:300},
+    {m:'iPhone 14 Pro Max',c:'128GB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 14 Pro Max',c:'256GB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 14 Pro Max',c:'512GB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 14 Pro Max',c:'1TB',ib:1000,is:500,ob:800,os:500},
+    {m:'iPhone 13',c:'128GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13',c:'256GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13',c:'512GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 mini',c:'128GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 mini',c:'256GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 mini',c:'512GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 Pro',c:'128GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 Pro',c:'256GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 Pro',c:'512GB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 Pro',c:'1TB',ib:600,is:100,ob:400,os:100},
+    {m:'iPhone 13 Pro Max',c:'128GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 13 Pro Max',c:'256GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 13 Pro Max',c:'512GB',ib:700,is:200,ob:500,os:200},
+    {m:'iPhone 13 Pro Max',c:'1TB',ib:700,is:200,ob:500,os:200},
     {m:'iPhone 12',c:'64GB',ib:500,is:0,ob:300,os:0},
     {m:'iPhone 12',c:'128GB',ib:500,is:0,ob:300,os:0},
     {m:'iPhone 12',c:'256GB',ib:500,is:0,ob:300,os:0},
@@ -492,22 +554,26 @@
     {m:'iPhone 11 Pro',c:'512GB',ib:500,is:0,ob:300,os:0},
     {m:'iPhone 11 Pro Max',c:'64GB',ib:500,is:0,ob:300,os:0},
     {m:'iPhone 11 Pro Max',c:'256GB',ib:500,is:0,ob:300,os:0},
-    {m:'iPhone 11 Pro Max',c:'512GB',ib:500,is:0,ob:300,os:0}
+    {m:'iPhone 11 Pro Max',c:'512GB',ib:500,is:0,ob:300,os:0},
   ];
 
   function tcGetDefaultState(){
     return {
-      series:'Pro',
+      series:'pro',
       modelId:'pro-256',
-      customerType:'existing',
-      mode:'package',
+      promo:'existing',       // existing | new | device
+      ageGroup:'over1',       // under1 | over1 (only used when promo === existing)
       pkg:1499,
+      privilege:'none',       // none | aou | trueonline | black | red
+      aouSubPkg:699,          // package tier of the OTHER number used to redeem AOU (699 or 1299)
+      aouTier:'2',            // 1 | 2 | 11 (years of tenure on that other number)
       tradeIn:false,
       oldModelIdx:0,
-      payment:'installment',
+      payment:'installment',  // installment (0% 10 เดือน ผ่านธนาคารที่ร่วมรายการ) | other
       tradeInValue:0,
-      truepoint:false,
-      aou:false
+      pointsChoice:null,      // one of TC_POINTS_OPTIONS ids, or null
+      duoChoice:null,         // one of TC_DUO_BONUS_OPTIONS ids, or null
+      mstamp:false
     };
   }
   var tcState = tcGetDefaultState();
@@ -521,29 +587,33 @@
     return e;
   }
   function tcGetModel(){ return TC_MODELS.filter(function(m){ return m.id === tcState.modelId; })[0]; }
-  function tcGetPkg(){
-    if(tcState.mode !== 'package') return null;
+  function tcGetPkgObj(){
+    if(tcState.promo === 'device') return null;
     var found = null;
-    TC_PACKAGES.forEach(function(p){ if(p.price === tcState.pkg) found = p; });
+    tcGetPackages().forEach(function(p){ if(p.price === tcState.pkg) found = p; });
     return found;
   }
 
-  /* ---------- STEP 1 : series + storage + customer type ---------- */
+  /* ---------- STEP 1 : series + storage ---------- */
   var tcSeriesToggle = document.getElementById('tc-series-toggle');
-  ['Pro','Pro Max'].forEach(function(s){
-    var b = tcEl('button', 'seg-btn' + (tcState.series === s ? ' active' : ''), 'iPhone 18 ' + s);
+  TC_SERIES.forEach(function(s){
+    var b = tcEl('button', 'seg-btn' + (tcState.series === s.key ? ' active' : ''), s.label);
     b.type = 'button';
     b.addEventListener('click', function(){
-      tcState.series = s;
-      var list = TC_MODELS.filter(function(m){ return m.series === s; });
+      tcState.series = s.key;
+      var list = TC_MODELS.filter(function(m){ return m.series === s.key; });
       tcState.modelId = list[0].id;
-      tcRenderSeries(); tcRenderStorage(); tcRenderAll();
+      var pkgs = tcGetPackages();
+      if(tcState.promo !== 'device' && !pkgs.some(function(p){ return p.price === tcState.pkg; })){
+        tcState.pkg = pkgs.filter(function(p){ return p.badge; })[0] ? pkgs.filter(function(p){ return p.badge; })[0].price : pkgs[0].price;
+      }
+      tcRenderSeries(); tcRenderStorage(); tcRenderPackages(); tcRenderAll();
     });
     tcSeriesToggle.appendChild(b);
   });
   function tcRenderSeries(){
     Array.prototype.forEach.call(tcSeriesToggle.children, function(b, i){
-      b.classList.toggle('active', (i===0?'Pro':'Pro Max') === tcState.series);
+      b.classList.toggle('active', TC_SERIES[i].key === tcState.series);
     });
   }
 
@@ -565,70 +635,155 @@
 
   var tcCustList = document.getElementById('tc-customer-list');
   var tcCustDefs = [
-    {key:'existing', label:'ลูกค้าทรู ดีแทค รายเดือนปัจจุบัน', note:'ไม่ต้องชำระค่าบริการล่วงหน้า'},
-    {key:'new', label:'เปิดเบอร์ใหม่ / ย้ายค่ายเบอร์เดิม / เปลี่ยนเติมเงินเป็นรายเดือน', note:'มีค่าบริการล่วงหน้าตามแพ็กเกจ'}
+    {key:'existing', label:'ลูกค้าทรู ดีแทค รายเดือนปัจจุบัน', note:'ค่าบริการล่วงหน้าขึ้นอยู่กับอายุการใช้งาน (เลือกด้านล่าง)'},
+    {key:'new',      label:'เปิดเบอร์ใหม่ / ย้ายค่ายเบอร์เดิม / เปลี่ยนเติมเงินเป็นรายเดือน', note:'มีค่าบริการล่วงหน้าตามแพ็กเกจเสมอ'},
+    {key:'device',   label:'ซื้อเครื่องเปล่า (ไม่สมัครแพ็กเกจ)', note:'ไม่ได้รับส่วนลดค่าเครื่องจากแพ็กเกจ แต่ยังรับ Trade-in On Top ต่อที่ 1 ฐาน (1,000 บาท) ได้หากนำเครื่องเก่ามาเทรด'}
   ];
   tcCustDefs.forEach(function(d){
     var row = tcEl('label', 'opt-row');
     row.innerHTML = '<input type="radio" name="tc-cust">' +
       '<span class="opt-body"><span class="opt-title">'+d.label+'</span>' +
-      '<span class="opt-note">'+d.note+'</span></span>';
-    row.querySelector('input').checked = tcState.customerType === d.key;
+      '<span class="opt-note">'+d.note+'</span>' +
+      '<span class="opt-sub-slot"></span></span>';
+    row.querySelector('input').checked = tcState.promo === d.key;
     row.querySelector('input').addEventListener('change', function(){
-      tcState.customerType = d.key;
-      tcRenderAll();
+      tcState.promo = d.key;
+      tcRenderCustList(); tcRenderPurchaseUI(); tcRenderAll();
     });
     tcCustList.appendChild(row);
   });
-
-  /* ---------- STEP 2 : purchase mode ---------- */
-  var tcModeToggle = document.getElementById('tc-mode-toggle');
-  var tcModeDefs = [
-    {key:'package', label:'ซื้อพร้อมแพ็กเกจรายเดือน'},
-    {key:'cash', label:'ซื้อเครื่องเปล่า'}
-  ];
-  tcModeDefs.forEach(function(d){
-    var b = tcEl('button', 'seg-btn' + (tcState.mode === d.key ? ' active' : ''), d.label);
-    b.type = 'button';
-    b.addEventListener('click', function(){
-      tcState.mode = d.key;
-      tcRenderModeUI(); tcRenderAll();
+  function tcRenderCustList(){
+    Array.prototype.forEach.call(tcCustList.children, function(row, i){
+      var d = tcCustDefs[i];
+      row.querySelector('input').checked = tcState.promo === d.key;
+      var slot = row.querySelector('.opt-sub-slot') || row.querySelector('.opt-sub');
+      if(d.key === 'existing' && tcState.promo === 'existing'){
+        var sub = tcEl('div','opt-sub');
+        sub.innerHTML = '<div class="field-label" style="margin:0 0 6px;">อายุการใช้งานเบอร์นี้</div>';
+        var grp = tcEl('div','seg-btn-row');
+        [{k:'under1',t:'ต่ำกว่า 1 ปี (มีค่าบริการล่วงหน้า)'},{k:'over1',t:'มากกว่า 1 ปี (ฟรี ไม่มีค่าบริการล่วงหน้า)'}].forEach(function(o){
+          var b = tcEl('button','seg-btn'+(tcState.ageGroup===o.k?' active':''), o.t);
+          b.type='button'; b.style.fontSize='12.5px';
+          b.addEventListener('click', function(){ tcState.ageGroup = o.k; tcRenderCustList(); tcRenderAll(); });
+          grp.appendChild(b);
+        });
+        sub.appendChild(grp);
+        if(slot) slot.replaceWith(sub); else row.appendChild(sub);
+      } else {
+        if(slot && slot.className === 'opt-sub'){ var empty = tcEl('span','opt-sub-slot'); slot.replaceWith(empty); }
+      }
     });
-    tcModeToggle.appendChild(b);
-  });
-  function tcRenderModeUI(){
-    Array.prototype.forEach.call(tcModeToggle.children, function(b, i){
-      b.classList.toggle('active', tcModeDefs[i].key === tcState.mode);
-    });
-    document.getElementById('tc-package-block').hidden = tcState.mode !== 'package';
-    document.getElementById('tc-cash-note').hidden = tcState.mode === 'package';
   }
 
+  /* ---------- STEP 2 : package + member privilege ---------- */
   var tcPackageGrid = document.getElementById('tc-package-grid');
   function tcRenderPackages(){
     tcPackageGrid.innerHTML = '';
-    TC_PACKAGES.forEach(function(p){
+    tcGetPackages().forEach(function(p){
       var b = tcEl('button', 'package-btn' + (tcState.pkg === p.price ? ' active' : ''),
-        (p.price === 1499 ? '<span class="badge">โปรน่าล็อก</span>' : '') +
+        (p.badge ? '<span class="badge">โปรน่าล็อก</span>' : '') +
         '<div class="p num">'+p.price.toLocaleString('th-TH')+'/ด.</div>'+
         '<div class="d num">ลดค่าเครื่อง '+p.disc.toLocaleString('th-TH')+'</div>');
       b.type = 'button';
       b.addEventListener('click', function(){
         tcState.pkg = p.price;
-        tcRenderPackages(); tcRenderAll();
+        tcRenderPackages(); tcRenderPrivileges(); tcRenderAll();
       });
       tcPackageGrid.appendChild(b);
     });
   }
+  function tcRenderPurchaseUI(){
+    document.getElementById('tc-package-block').hidden = tcState.promo === 'device';
+    document.getElementById('tc-privilege-block').hidden = tcState.promo === 'device' && tcState.privilege !== 'aou';
+  }
+
+  function tcPrivilegeEligible(key){
+    if(key === 'aou'){
+      return (tcState.promo === 'existing' && tcState.ageGroup === 'over1') || tcState.promo === 'device';
+    }
+    if(tcState.promo === 'device') return false;
+    return tcState.pkg >= 899;
+  }
+  function tcPrivilegeAmount(key){
+    if(!tcPrivilegeEligible(key)) return 0;
+    if(key === 'aou'){
+      var tier = TC_AOU_TIERS.filter(function(t){ return t.id === tcState.aouTier; })[0];
+      if(!tier) return 0;
+      return tcState.aouSubPkg >= 1299 ? tier.double : tier.base;
+    }
+    if(key === 'trueonline' || key === 'red'){
+      return tcState.pkg >= 1299 ? 1000 : 500;
+    }
+    if(key === 'black'){
+      if(tcState.series === 'duo') return tcState.pkg >= 1299 ? 2000 : 500;
+      return tcState.pkg >= 1299 ? 1000 : 500; // Pro / Pro Max — model-specific override
+    }
+    return 0;
+  }
+
+  var tcPrivilegeDefs = [
+    {key:'aou',        title:'สิทธิพิเศษ ยิ่งอยู่นานยิ่งลดเพิ่ม (AOU)'},
+    {key:'trueonline', title:'สิทธิพิเศษ TrueOnline / TrueVisions'},
+    {key:'black',      title:'สิทธิพิเศษ True Black / Platinum Blue Member'},
+    {key:'red',        title:'สิทธิพิเศษ True Red / Gold Member'}
+  ];
+  var tcPrivilegeList = document.getElementById('tc-privilege-list');
+  function tcRenderPrivileges(){
+    tcPrivilegeList.innerHTML = '';
+    var noneRow = tcEl('label','opt-row');
+    noneRow.innerHTML = '<input type="radio" name="tc-priv">' +
+      '<span class="opt-body"><span class="opt-title">ไม่ใช้สิทธิ์กลุ่มนี้</span></span>';
+    noneRow.querySelector('input').checked = tcState.privilege === 'none';
+    noneRow.querySelector('input').addEventListener('change', function(){ tcState.privilege = 'none'; tcRenderPrivileges(); tcRenderAll(); });
+    tcPrivilegeList.appendChild(noneRow);
+
+    tcPrivilegeDefs.forEach(function(d){
+      var eligible = tcPrivilegeEligible(d.key);
+      var amt = eligible ? tcPrivilegeAmount(d.key) : 0;
+      var row = tcEl('label','opt-row'+(eligible?'':' disabled'));
+      row.innerHTML = '<input type="radio" name="tc-priv">' +
+        '<span class="opt-body"><span class="opt-title"><span>'+d.title+'</span>'+(eligible?'<span class="amt num">+'+tcFmt(amt)+'</span>':'')+'</span>' +
+        '<span class="opt-note">'+(eligible ? 'เลือกใช้สิทธิ์นี้แทนสิทธิ์อื่นในกลุ่มเดียวกัน (ใช้ได้ทีละ 1 สิทธิ์)' : (d.key==='aou' ? 'ใช้ได้เมื่อเป็นลูกค้าปัจจุบันอายุใช้งานมากกว่า 1 ปี หรือซื้อเครื่องเปล่า' : 'ต้องสมัครแพ็กเกจ 899 บาท/เดือนขึ้นไป (ลูกค้าปัจจุบัน/เปิดเบอร์ใหม่ เท่านั้น)'))+'</span>' +
+        '<span class="opt-sub-slot"></span></span>';
+      var input = row.querySelector('input');
+      input.checked = tcState.privilege === d.key;
+      input.disabled = !eligible;
+      input.addEventListener('change', function(){ tcState.privilege = d.key; tcRenderPrivileges(); tcRenderAll(); });
+      tcPrivilegeList.appendChild(row);
+
+      if(d.key === 'aou' && tcState.privilege === 'aou' && eligible){
+        var sub = tcEl('div','opt-sub');
+        sub.innerHTML = '<div class="field-label" style="margin:0 0 6px;">แพ็กเกจของเบอร์ที่ใช้รับสิทธิ์ (กด *399*888#)</div>';
+        var pkgGrp = tcEl('div','seg-btn-row');
+        [699,1299].forEach(function(v){
+          var b = tcEl('button','seg-btn'+(tcState.aouSubPkg===v?' active':''), 'แพ็กเกจ '+v.toLocaleString('th-TH'));
+          b.type='button'; b.style.fontSize='12.5px';
+          b.addEventListener('click', function(){ tcState.aouSubPkg = v; tcRenderPrivileges(); tcRenderAll(); });
+          pkgGrp.appendChild(b);
+        });
+        sub.appendChild(pkgGrp);
+        var tierLabel = tcEl('div','field-label','อายุการใช้งานเบอร์นั้น');
+        tierLabel.style.marginTop = '10px';
+        sub.appendChild(tierLabel);
+        var tierGrp = tcEl('div','seg-btn-row');
+        TC_AOU_TIERS.forEach(function(t){
+          var amt = tcState.aouSubPkg >= 1299 ? t.double : t.base;
+          var b = tcEl('button','seg-btn'+(tcState.aouTier===t.id?' active':''), t.title+' (+'+tcFmt(amt)+')');
+          b.type='button'; b.style.fontSize='12.5px';
+          b.addEventListener('click', function(){ tcState.aouTier = t.id; tcRenderPrivileges(); tcRenderAll(); });
+          tierGrp.appendChild(b);
+        });
+        sub.appendChild(tierGrp);
+        row.querySelector('.opt-sub-slot').replaceWith(sub);
+      }
+    });
+  }
+  function tcPrivilegeTotal(){
+    if(tcState.privilege === 'none') return 0;
+    return tcPrivilegeAmount(tcState.privilege);
+  }
 
   /* ---------- STEP 3 : trade-in ---------- */
-  function tcTier1(){
-    if(!tcState.tradeIn) return 0;
-    if(tcState.mode === 'cash') return 1000;
-    if(tcState.pkg === 599) return null; // ineligible
-    if(tcState.pkg === 1499) return 3000;
-    return 2000; // 699-1299
-  }
   function tcOldModelAmt(){
     var row = TRADEIN_CAMPAIGN_MODELS[tcState.oldModelIdx];
     if(!row) return 0;
@@ -652,7 +807,7 @@
     var row1 = tcEl('label','opt-row');
     row1.innerHTML = '<input type="checkbox">' +
       '<span class="opt-body"><span class="opt-title">นำเครื่องเก่ามาเทรด (Trade-in On Top)</span>' +
-      '<span class="opt-note">รับส่วนลด Trade-in On Top เพิ่มเติม (รวมส่วนลดตามแพ็กเกจ + วิธีชำระเงิน + Special On Top 21–30 พ.ย. 69 ไว้แล้ว) และสามารถกรอกมูลค่าเครื่องเก่าที่ประเมินได้จริงด้านล่าง เพื่อนำมารวมเป็นส่วนลดในยอดสรุปด้วย</span>' +
+      '<span class="opt-note">รับส่วนลด Trade-in On Top เพิ่มเติม (ต่อที่ 1 ตามแพ็กเกจ/ประเภทการซื้อ + ต่อที่ 2 ตามรุ่น/ความจุเครื่องเก่าและวิธีชำระเงิน) และสามารถกรอกมูลค่าเครื่องเก่าที่ประเมินได้จริงด้านล่าง เพื่อนำมารวมเป็นส่วนลดในยอดสรุปด้วย</span>' +
       '<span class="opt-sub-slot"></span></span>';
     row1.querySelector('input').checked = tcState.tradeIn;
     row1.querySelector('input').addEventListener('change', function(e){
@@ -663,7 +818,7 @@
     if(tcState.tradeIn){
       var sub = tcEl('div','opt-sub');
 
-      var modelLabel = tcEl('div','field-label','เลือกรุ่น / ความจุ iPhone เครื่องเก่าที่นำมาเทรด');
+      var modelLabel = tcEl('div','field-label','เลือกรุ่น / ความจุ เครื่องเก่าที่นำมาเทรด');
       sub.appendChild(modelLabel);
 
       var modelSel = tcEl('select');
@@ -689,8 +844,8 @@
       sub.appendChild(payLabel);
       var paySel = tcEl('select');
       paySel.innerHTML =
-        '<option value="installment">ผ่อนชำระ 0% (บัตร Krungsri / UOB)</option>' +
-        '<option value="other">บัตรเครดิตอื่น / เงินสด</option>';
+        '<option value="installment">ผ่อนชำระ 0% 10 เดือน ผ่านบัตรเครดิตที่ร่วมรายการ (กรุงศรี/UOB/KTC/กรุงเทพ/กสิกรไทย/ไทยพาณิชย์/ทหารไทยธนชาต/ยูเมะพลัส/อิออน)</option>' +
+        '<option value="other">ชำระประเภทอื่น (เงินสด/QR/เต็มจำนวนผ่านบัตร/ทรูมันนี่/เพย์เน็กซ์)</option>';
       paySel.value = tcState.payment;
       paySel.addEventListener('change', function(){ tcState.payment = paySel.value; tcRenderAll(); });
       sub.appendChild(paySel);
@@ -703,7 +858,7 @@
       } else {
         var oldAmt = tcOldModelAmt();
         var total = t1 + oldAmt;
-        note.textContent = 'ส่วนลด Trade-in On Top = ต่อที่ 1 ตามแพ็กเกจ ('+tcFmt(t1)+') + ต่อที่ 2 ตามรุ่นเครื่องเก่า/วิธีชำระเงิน รวม Special On Top ('+tcFmt(oldAmt)+') = '+tcFmt(total)+' บาท';
+        note.textContent = 'ส่วนลด Trade-in On Top = ต่อที่ 1 ตามแพ็กเกจ/ประเภทการซื้อ ('+tcFmt(t1)+') + ต่อที่ 2 ตามรุ่น/ความจุเครื่องเก่าและวิธีชำระเงิน ('+tcFmt(oldAmt)+') = '+tcFmt(total)+' บาท';
       }
       sub.appendChild(note);
 
@@ -732,46 +887,87 @@
     tcTradeinList.appendChild(row1);
   }
 
-  /* ---------- STEP 4 : bonus ---------- */
-  var tcBonusList = document.getElementById('tc-bonus-list');
-  function tcTruepointEligible(){ return tcState.mode === 'package' && tcState.pkg >= 699; }
-  function tcAouEligible(){ return tcState.mode === 'cash' || (tcState.mode === 'package' && tcState.pkg !== 599); }
-  function tcRenderBonus(){
-    tcBonusList.innerHTML = '';
+  /* ---------- STEP 4 : ส่วนลด On-Top ---------- */
+  var tcOntopList = document.getElementById('tc-ontop-list');
+  function tcPointsEligible(){ return tcState.promo !== 'device' && tcState.pkg >= 699; }
+  function tcDuoBonusEligible(){ return tcState.promo !== 'device' && tcState.pkg >= 699; }
+  function tcRenderOntop(){
+    tcOntopList.innerHTML = '';
 
-    var tpEligible = tcTruepointEligible();
-    var row1 = tcEl('label','opt-row' + (tpEligible ? '' : ' disabled'));
-    row1.innerHTML = '<input type="checkbox">' +
-      '<span class="opt-body"><span class="opt-title">แลกคะแนน TruePoint / dtac coin 500 แต้ม</span>' +
-      '<span class="opt-note">'+(tpEligible ? 'รับส่วนลดเพิ่ม 500 บาท (ต้องสมัครแพ็กเกจ 699 บาท/เดือนขึ้นไป)' : 'ต้องสมัครแพ็กเกจ 699 บาท/เดือนขึ้นไป (ไม่รวมแพ็กเกจ 599 และซื้อเครื่องเปล่า)')+'</span></span>';
-    var tpInput = row1.querySelector('input');
-    tpInput.checked = tcState.truepoint && tpEligible;
-    tpInput.disabled = !tpEligible;
-    tpInput.addEventListener('change', function(e){ tcState.truepoint = e.target.checked; tcRenderAll(); });
-    tcBonusList.appendChild(row1);
+    var pEligible = tcPointsEligible();
+    var pGroupLabel = tcEl('div','field-label','แลกคะแนนส่วนลดทรูพอยท์ / ดีแทคคอยน์');
+    tcOntopList.appendChild(pGroupLabel);
+    var pNote = tcEl('div','opt-note', pEligible ? '' : 'เลือกแพ็กเกจ 699 บาท/เดือนขึ้นไปในขั้นตอนที่ 2 ก่อน (ไม่ร่วมรายการซื้อเครื่องเปล่า)');
+    if(!pEligible){ pNote.style.marginBottom = '8px'; tcOntopList.appendChild(pNote); }
+    var pNoneRow = tcEl('label','opt-row'+(pEligible?'':' disabled'));
+    pNoneRow.innerHTML = '<input type="radio" name="tc-points">' +
+      '<span class="opt-body"><span class="opt-title">ไม่แลกคะแนน</span></span>';
+    pNoneRow.querySelector('input').checked = !tcState.pointsChoice;
+    pNoneRow.querySelector('input').disabled = !pEligible;
+    pNoneRow.querySelector('input').addEventListener('change', function(){ tcState.pointsChoice = null; tcRenderOntop(); tcRenderAll(); });
+    tcOntopList.appendChild(pNoneRow);
+    TC_POINTS_OPTIONS.forEach(function(o){
+      var row = tcEl('label','opt-row'+(pEligible?'':' disabled'));
+      row.innerHTML = '<input type="radio" name="tc-points">' +
+        '<span class="opt-body"><span class="opt-title"><span>'+o.title+'</span><span class="amt num">+'+tcFmt(o.amount)+'</span></span></span>';
+      var input = row.querySelector('input');
+      input.checked = tcState.pointsChoice === o.id;
+      input.disabled = !pEligible;
+      input.addEventListener('change', function(){ tcState.pointsChoice = o.id; tcRenderOntop(); tcRenderAll(); });
+      tcOntopList.appendChild(row);
+    });
 
-    var aouEligible = tcAouEligible();
-    var row2 = tcEl('label','opt-row' + (aouEligible ? '' : ' disabled'));
-    row2.innerHTML = '<input type="checkbox">' +
-      '<span class="opt-body"><span class="opt-title">สิทธิ์อายุการใช้งาน (AOU) 2 ปีขึ้นไป</span>' +
-      '<span class="opt-note">'+(aouEligible ? 'รับส่วนลดเพิ่ม 500 บาท' : 'ไม่ร่วมรายการกับแพ็กเกจ 599')+'</span></span>';
-    var aouInput = row2.querySelector('input');
-    aouInput.checked = tcState.aou && aouEligible;
-    aouInput.disabled = !aouEligible;
-    aouInput.addEventListener('change', function(e){ tcState.aou = e.target.checked; tcRenderAll(); });
-    tcBonusList.appendChild(row2);
+    var dLabel = tcEl('div','field-label','ส่วนลดพิเศษเพิ่มเติม ทรูแบล็ค / PLATINUM BLUE MEMBER (ซ้อนทับกับสิทธิ์ขั้นตอนที่ 2 ได้)');
+    dLabel.style.marginTop = '16px';
+    tcOntopList.appendChild(dLabel);
+    var dEligible = tcDuoBonusEligible();
+    var dNoneRow = tcEl('label','opt-row'+(dEligible?'':' disabled'));
+    dNoneRow.innerHTML = '<input type="radio" name="tc-duobonus">' +
+      '<span class="opt-body"><span class="opt-title">ไม่ใช้สิทธิ์นี้</span></span>';
+    dNoneRow.querySelector('input').checked = !tcState.duoChoice;
+    dNoneRow.querySelector('input').disabled = !dEligible;
+    dNoneRow.querySelector('input').addEventListener('change', function(){ tcState.duoChoice = null; tcRenderOntop(); tcRenderAll(); });
+    tcOntopList.appendChild(dNoneRow);
+    TC_DUO_BONUS_OPTIONS.forEach(function(o){
+      var row = tcEl('label','opt-row'+(dEligible?'':' disabled'));
+      row.innerHTML = '<input type="radio" name="tc-duobonus">' +
+        '<span class="opt-body"><span class="opt-title"><span>'+o.title+'</span><span class="amt num">+'+tcFmt(o.amount)+'</span></span></span>';
+      var input = row.querySelector('input');
+      input.checked = tcState.duoChoice === o.id;
+      input.disabled = !dEligible;
+      input.addEventListener('change', function(){ tcState.duoChoice = o.id; tcRenderOntop(); tcRenderAll(); });
+      tcOntopList.appendChild(row);
+    });
+
+    var mRow = tcEl('label','opt-row');
+    mRow.style.marginTop = '16px';
+    mRow.innerHTML = '<input type="checkbox">' +
+      '<span class="opt-body"><span class="opt-title"><span>ใช้ M-Stamp มูลค่า 277 บาท (All Member)</span><span class="amt num">+'+tcFmt(TC_MSTAMP_AMOUNT)+'</span></span></span>';
+    mRow.querySelector('input').checked = tcState.mstamp;
+    mRow.querySelector('input').addEventListener('change', function(e){ tcState.mstamp = e.target.checked; tcRenderAll(); });
+    tcOntopList.appendChild(mRow);
   }
-  function tcBonusTotal(){
+  function tcOntopTotal(){
     var total = 0;
-    if(tcState.truepoint && tcTruepointEligible()) total += 500;
-    if(tcState.aou && tcAouEligible()) total += 500;
+    if(tcState.pointsChoice){
+      var po = TC_POINTS_OPTIONS.filter(function(o){ return o.id === tcState.pointsChoice; })[0];
+      if(po && tcPointsEligible()) total += po.amount;
+    }
+    if(tcState.duoChoice){
+      var dobj = TC_DUO_BONUS_OPTIONS.filter(function(o){ return o.id === tcState.duoChoice; })[0];
+      if(dobj && tcDuoBonusEligible()) total += dobj.amount;
+    }
+    if(tcState.mstamp) total += TC_MSTAMP_AMOUNT;
     return total;
   }
 
   /* ---------- RENDER ALL ---------- */
   function tcRenderAll(){
+    tcRenderCustList();
+    tcRenderPurchaseUI();
+    tcRenderPrivileges();
     tcRenderTradein();
-    tcRenderBonus();
+    tcRenderOntop();
     tcUpdateSummary();
   }
 
@@ -779,21 +975,27 @@
     var m = tcGetModel();
     document.getElementById('tc-rrp-display').textContent = tcFmt(m.rrp);
 
-    var p = tcGetPkg();
+    var p = tcGetPkgObj();
     var instantDisc = p ? p.disc : 0;
-    var deposit = (p && tcState.customerType === 'new') ? p.deposit : 0;
+    var feeDue = 0;
+    if(p){
+      if(tcState.promo === 'existing' && tcState.ageGroup === 'over1') feeDue = 0;
+      else feeDue = p.fee;
+    }
 
     var special = m.rrp - instantDisc;
     var tradeInAmt = tcTradeInTotal();
     var tradeInValueAmt = tcTradeInValueAmt();
-    var bonusAmt = tcBonusTotal();
-    var addonTotal = tradeInAmt + tradeInValueAmt + bonusAmt;
+    var privilegeAmt = tcPrivilegeTotal();
+    var ontopAmt = tcOntopTotal();
+    var addonTotal = tradeInAmt + tradeInValueAmt + privilegeAmt + ontopAmt;
     var finalPrice = Math.max(0, special - addonTotal);
     var totalSavings = instantDisc + addonTotal;
 
-    document.getElementById('tc-sum-model').textContent = 'iPhone 18 ' + m.series + ' ' + m.storage;
+    var seriesLabel = TC_SERIES.filter(function(s){ return s.key === tcState.series; })[0].label;
+    document.getElementById('tc-sum-model').textContent = seriesLabel + ' ' + m.storage;
     document.getElementById('tc-sum-rrp').textContent = tcFmt(m.rrp);
-    document.getElementById('tc-sum-instant-row').style.display = tcState.mode==='package' ? 'flex' : 'none';
+    document.getElementById('tc-sum-instant-row').style.display = tcState.promo!=='device' ? 'flex' : 'none';
     document.getElementById('tc-sum-instant').textContent = tcFmtSigned(instantDisc, '-');
 
     var addonRowsWrap = document.getElementById('tc-sum-addon-rows');
@@ -804,21 +1006,32 @@
     }
     tcAddRow('เครื่องเก่าแลกใหม่ (Trade-in On Top)', tradeInAmt);
     tcAddRow('มูลค่าเครื่องเก่าที่นำมาเทรด (ประเมินจริง)', tradeInValueAmt);
-    tcAddRow('แลกคะแนน TruePoint/dtac coin', (tcState.truepoint && tcTruepointEligible()) ? 500 : 0);
-    tcAddRow('สิทธิ์อายุการใช้งาน (AOU)', (tcState.aou && tcAouEligible()) ? 500 : 0);
+    if(tcState.privilege !== 'none'){
+      var pDef = tcPrivilegeDefs.filter(function(d){ return d.key === tcState.privilege; })[0];
+      tcAddRow(pDef ? pDef.title : 'สิทธิพิเศษลูกค้าทรู ดีแทค', privilegeAmt);
+    }
+    if(tcState.pointsChoice){
+      var po2 = TC_POINTS_OPTIONS.filter(function(o){ return o.id === tcState.pointsChoice; })[0];
+      tcAddRow('แลกคะแนน '+(po2?po2.title:''), (po2 && tcPointsEligible()) ? po2.amount : 0);
+    }
+    if(tcState.duoChoice){
+      var do2 = TC_DUO_BONUS_OPTIONS.filter(function(o){ return o.id === tcState.duoChoice; })[0];
+      tcAddRow('ส่วนลดพิเศษ '+(do2?do2.title:''), (do2 && tcDuoBonusEligible()) ? do2.amount : 0);
+    }
+    tcAddRow('ใช้ M-Stamp (All Member)', tcState.mstamp ? TC_MSTAMP_AMOUNT : 0);
 
     document.getElementById('tc-sum-total').textContent = tcFmt(finalPrice);
     document.getElementById('tc-sum-savings').textContent = tcFmtSigned(totalSavings);
 
     var extra = document.getElementById('tc-sum-extra');
     extra.innerHTML = '';
-    if(tcState.mode === 'package'){
+    if(tcState.promo !== 'device'){
       extra.appendChild(tcEl('div','sum-row',
         '<span>ค่าแพ็กเกจรายเดือนที่ต้องสมัคร</span><span class="v num">'+tcState.pkg.toLocaleString('th-TH')+' บาท/ด.</span>'));
       extra.appendChild(tcEl('div','sum-row',
-        '<span>ค่าบริการล่วงหน้า'+(tcState.customerType==='existing'?' (ยกเว้น)':'')+'</span><span class="v num">'+tcFmt(deposit)+'</span>'));
+        '<span>ค่าบริการล่วงหน้า'+((tcState.promo==='existing' && tcState.ageGroup==='over1')?' (ยกเว้น)':'')+'</span><span class="v num">'+tcFmt(feeDue)+'</span>'));
     }
-    var dueToday = finalPrice + deposit;
+    var dueToday = finalPrice + feeDue;
     extra.appendChild(tcEl('div','sum-row',
       '<strong style="font-weight:700;">ยอดชำระโดยประมาณวันนี้</strong><span class="v num" style="font-weight:700;">'+tcFmt(dueToday)+'</span>'));
     extra.appendChild(tcEl('div','sum-row',
@@ -828,8 +1041,10 @@
 
   tcRenderSeries();
   tcRenderStorage();
-  tcRenderModeUI();
+  tcRenderCustList();
+  tcRenderPurchaseUI();
   tcRenderPackages();
+  tcRenderPrivileges();
   tcRenderAll();
 })();
 
@@ -851,5 +1066,4 @@
 </script>
 
 
-</body>
 </html>
